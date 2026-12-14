@@ -1,0 +1,19 @@
+# Carpetas de compilación y CMake
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+
+# Archivos temporales de Visual Studio / IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# Binarios compilados
+*.vst3/
+*.exe
+*.dll
+*.pdb
